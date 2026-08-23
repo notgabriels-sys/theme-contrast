@@ -73,6 +73,9 @@ Built to check a set of 50 Obsidian themes, and it immediately found four colour
 in **every one of them** — faint text, comments and checkbox borders that looked fine by eye.
 All fifty were rebuilt with the failing colours lifted until they passed.
 
+Companion tool: [htmlshot](https://github.com/notgabriels-sys/htmlshot) — render HTML to
+exact-size PNGs and PDFs with headless Chrome, same zero-dependency approach.
+
 The themes it was built for: [50 dark Claude Code themes](https://github.com/notgabriels-sys/claude-code-50-dark-themes)
 (free, MIT) · [live demos of the rest](https://notgabriels-sys.github.io/dark-templates-demo/)
 
