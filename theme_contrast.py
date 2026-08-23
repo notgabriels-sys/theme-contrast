@@ -109,7 +109,10 @@ SKIP_HINTS = ('background', 'bg', 'surface', 'canvas', 'page', 'fill', 'overlay'
               'highlight-bg', 'meter', 'track', 'titlebar', 'scrollbar', 'grid',
               'code-background', 'tag-background', 'row-alt', 'stripe', 'backdrop',
               # decorative separators: WCAG does not require contrast for these
-              'divider', 'hr-', 'hr_', 'rule', 'guide', 'separator', 'hair')
+              'divider', 'hr-', 'hr_', 'rule', 'guide', 'separator', 'hair',
+              # elevated / recessed surfaces are still surfaces
+              'raised', 'elevated', 'card', 'panel', 'sunken', 'well', 'sheet',
+              'tint', 'veil', 'mask', 'popover', 'tooltip-bg', 'menu-bg', 'input-bg')
 
 # WCAG 1.4.11: non-text UI parts that must be identifiable need 3:1.
 UI_HINTS   = ('border', 'outline', 'ring', 'icon', 'indicator', 'checkbox',
