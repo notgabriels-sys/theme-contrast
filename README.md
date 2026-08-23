@@ -69,6 +69,10 @@ black on white `21.00`, `#777` on white `4.48`, `#00f` on white `8.59`.
 
 ## Where it came from
 
+Long version, with the numbers and the fix:
+**[Every one of my 50 themes failed a contrast check](https://notgabriels-sys.github.io/dark-templates-demo/writing/contrast-floors.html)**
+
+
 Built to check a set of 50 Obsidian themes, and it immediately found four colours below floor
 in **every one of them** — faint text, comments and checkbox borders that looked fine by eye.
 All fifty were rebuilt with the failing colours lifted until they passed.
